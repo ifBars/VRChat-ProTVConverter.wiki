@@ -5,9 +5,9 @@ ProTVConvertor is a tool designed to simplify the process of creating playlists 
 ## Overview
 
 ### Key Features:
-- **Link Conversion**: Converts YouTube video and playlist links into the correct format for ProTV.
+- **Link Conversion**: Converts videos and youtube playlists into the correct format for ProTV.
 - **Batch Processing**: Supports adding multiple links at once, either individually or via playlists.
-- **Thumbnail Downloading**: Option to download video thumbnails.
+- **Thumbnail Downloading**: Option to download video thumbnails with the C# version.
 - **Invalid Link Detection**: Automatically removes deleted, private, or invalid YouTube videos.
 - **Fast Export**: Utilizes threading to speed up the conversion process.
 
@@ -19,7 +19,7 @@ The original version of ProTVConvertor is a C# desktop application. It offers a 
 [Download the C# version](https://github.com/ifBars/VRChat-ProTVConvertor/releases)
 
 ### New Web Version (Flask/Python)
-A new web version of ProTVConvertor has been developed using Flask and Python. This version offers a more user-friendly experience and can be accessed from any device with a web browser.
+A new web version of ProTVConvertor has been developed using Flask and Python. This version offers a more streamlined user-friendly experience, and can be accessed from almost any device with a web browser.
 
 [Access the Web Version](https://protv-convertor.onrender.com/)
 
@@ -29,7 +29,7 @@ To get started, choose the version of ProTVConvertor that best suits your needs.
 
 For detailed instructions on installation, usage, and FAQs, please refer to the specific pages for each version:
 
-- [C# Desktop Application](#c#-version)
+- [C# Desktop Application](#c#-desktop-version)
 - [Web Version](#web-version)
 
 If you encounter any issues or have questions, please check our [FAQ](#faq) section or [contact us](#contact).
