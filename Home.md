@@ -29,8 +29,8 @@ To get started, choose the version of ProTVConvertor that best suits your needs.
 
 For detailed instructions on installation, usage, and FAQs, please refer to the specific pages for each version:
 
-- [C# Desktop Application](#c#-desktop-version)
-- [Web Version](#web-version)
+- [C# Desktop Application](c#-desktop-version)
+- [Web Version](web-version)
 
 If you encounter any issues or have questions, please check our [FAQ](#faq) section.
 
