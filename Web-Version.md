@@ -25,14 +25,14 @@ The ProTVConvertor Web Version is a Flask-based web application designed to simp
      - Click `Load Playlist` to import all videos in the playlist.
 
    - **Custom Names:**
-     - Coming soon to web, for now use the [C# desktop application](#c#-desktop-version).
+     - Coming soon to web, for now use the [C# desktop application](C%23-Desktop-Version).
 
    - **Exporting Data:**
      - To export, ensure all your URLs are loaded, then click `Convert`. The application will generate a downloadable file with the playlist data in the correct format.
 
 3. **Additional Features:**
    - **Thumbnails:**
-     - Coming soon to web, for now use [C# desktop application](#c#-desktop-version).
+     - Coming soon to web, for now use [C# desktop application](C%23-Desktop-Version).
 
    - **Clearing Links:**
      - Use the `Clear Links` button to remove all current links from the list.
