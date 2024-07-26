@@ -32,7 +32,7 @@ For detailed instructions on installation, usage, and FAQs, please refer to the 
 - [C# Desktop Application](#c#-version)
 - [Web Version](#web-version)
 
-If you encounter any issues or have questions, please check our [FAQ](#faq) section or [contact us](#contact).
+If you encounter any issues or have questions, please check our [FAQ](#faq) section.
 
 ---
 
