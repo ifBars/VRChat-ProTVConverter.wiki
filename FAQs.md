@@ -6,6 +6,10 @@
 
 A: ProTVConvertor is a tool that converts lots of YouTube and HTTP/HTTPS links into the format required for ProTV, a VRChat add-on.
 
+**Q: Why did it not export/load all of my videos?**
+
+A: Try to clear all links, reload each link/playlist, and export again. If the issue continues, open an issue on the relevant Github.
+
 ## C# Version
 
 **Q: Why does it only export some videos from a playlist?**
