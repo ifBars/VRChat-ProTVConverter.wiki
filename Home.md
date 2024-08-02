@@ -14,7 +14,7 @@ ProTVConvertor is a tool designed to simplify the process of creating playlists 
 ## Versions
 
 ### Original C# Desktop Application
-The original version of ProTVConvertor is a C# desktop application. It offers a more detailed settings interface and requires .NET Desktop Runtime for installation.
+The original version of ProTVConvertor is a desktop application, made in C#. It offers a more detailed settings interface and requires .NET Desktop Runtime for installation.
 
 [Download the C# version](https://github.com/ifBars/VRChat-ProTVConvertor/releases)
 
