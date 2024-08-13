@@ -80,6 +80,6 @@ ProTVConvertor is a desktop application that converts YouTube video links, playl
 
 **Issues and Support:**
 
-- If you encounter any issues or have questions with/about the web version, please check the relevant [GitHub Issues](https://github.com/ifBars/VRChat-ProTVConvertor/issues) or open a new issue.
+- If you encounter any issues or have questions with/about the desktop version, please check the relevant [GitHub Issues](https://github.com/ifBars/VRChat-ProTVConvertor/issues) or open a new issue.
 
 For more details, refer to the [C# version README](https://github.com/ifBars/VRChat-ProTVConvertor/blob/main/README.md).
